@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 const BASE_ADDRESS =
-  process.env.NEXT_PUBLIC_BASE_ADDRESS ?? "https://www.marissavarzeas.com";
+  process.env.NEXT_PUBLIC_BASE_ADDRESS ?? "https://marissavarzeas.com";
 
 export const metadata: Metadata = {
   title: "Marissa Varzeas | Official Links & Contact",
