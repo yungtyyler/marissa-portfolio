@@ -1,6 +1,7 @@
 import Image from "next/image";
 import { links } from "@/constants";
 import ContactForm from "@/components/contact-form";
+import TikTokEmbed from "@/components/tiktok-embed";
 
 export default function Home() {
   return (
@@ -48,23 +49,11 @@ export default function Home() {
               As Seen On TikTok
             </span>
             <span className="text-xs bg-neutral-800 text-neutral-300 px-2 py-1 rounded-full font-medium">
-              🔥 750K+ Views
+              🔥 1M+ Views
             </span>
           </div>
 
-          <div className="relative w-full aspect-9/16 max-h-112.5 rounded-2xl overflow-hidden bg-neutral-950 border border-neutral-800">
-            <div className="absolute inset-0 flex items-center justify-center text-xs text-neutral-500 p-4 text-center">
-              <iframe
-                height="578"
-                width="325"
-                src="https://www.tiktok.com/player/v1/7716639630317145375?embed_from=webapp_share&music_info=1&description=1&autoplay=1&muted=0"
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; fullscreen; gyroscope; picture-in-picture; web-share"
-                title="Someone give her a raise lmao 💀 @Jonas Brothers #seattle #cakebytheocean #fyppp @joejonas"
-                loading="lazy"
-                allowFullScreen
-              ></iframe>
-            </div>
-          </div>
+          <TikTokEmbed />
         </div>
 
         {/* Contact Form */}
